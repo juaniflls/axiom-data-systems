@@ -1,0 +1,12 @@
+rubro,valor,unidad,procedencia
+Depreciación,1666666.6666666667,CF,precio de compra supuesto
+Costo oportunidad capital,333333.3333333333,CF,tasa y base de capital supuestas
+Personal fijo,1600000.0,CF,supuesto
+Conectividad,350000.0,CF,supuesto
+Alquiler y seguridad,450000.0,CF,supuesto
+Electricidad base,216848.016,CF,tarifa y benchmark; PUE supuesto
+Cargo demanda,230044.85504,CF,tarifa y potencia pico supuesta
+Trabajo operativo,1000.0,CV por VM,salario y productividad supuestos
+Otros variables,4500.0,CV por VM,supuesto
+Electricidad incremental,684.1290455999999,CV por VM,tarifa y benchmark; carga supuesta
+Congestión/soporte,5.0,CRC/VM²,supuesto

@@ -1,0 +1,5 @@
+AXIOM,Rival,pago_A,pago_B
+Contribuir,Contribuir,120,120
+Contribuir,No contribuir,-20,160
+No contribuir,Contribuir,160,-20
+No contribuir,No contribuir,0,0

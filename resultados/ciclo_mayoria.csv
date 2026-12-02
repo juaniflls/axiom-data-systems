@@ -1,0 +1,7 @@
+a,b,votos_a_sobre_b
+Privacidad,Precio,2
+Privacidad,Ambiente,1
+Precio,Privacidad,1
+Precio,Ambiente,2
+Ambiente,Privacidad,2
+Ambiente,Precio,1

@@ -1,0 +1,4 @@
+proveedor,plan,precio,unidad,url,limitacion,fecha_consulta,naturaleza
+DigitalOcean,Basic 2 vCPU / 4 GiB,24.0,USD/mes,https://www.digitalocean.com/pricing/droplets,"Precio publicado; 80 GiB SSD, 4000 GiB transferencia; verificar modalidad",2026-11-27,"precio comercial publicado, no precio de transacción"
+PartVPS,E2-4 San José 2 vCPU / 4 GB,28.9,USD/mes,https://partvps.com/es/vps/san-jose-costa-rica,"Precio publicado; 20 GB SSD, 2.5 TB transferencia; no equivalencia exacta",2026-11-27,"precio comercial publicado, no precio de transacción"
+Navégalo,Cloud S 2 vCPU dedicadas / 4 GB,29.99,USD/mes,https://navegalo.com/cloud-servers,"Antes de IVA; 80 GB SSD, 2 TB; no equivalencia exacta",2026-11-27,"precio publicado, no transacción"

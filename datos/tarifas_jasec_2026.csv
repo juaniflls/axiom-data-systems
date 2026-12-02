@@ -1,0 +1,5 @@
+fuente,tarifa,concepto,valor,unidad,url
+JASEC,T-1/T-3,energía primeros 3000 kWh,157410.0,CRC/mes,https://www.jasec.go.cr/wp-content/uploads/2021/04/TARIFAS-VIGENTES-2026-JASEC-RE-0072-IE-2025.pdf
+JASEC,T-1/T-3,energía adicional,52.47,CRC/kWh,https://www.jasec.go.cr/wp-content/uploads/2021/04/TARIFAS-VIGENTES-2026-JASEC-RE-0072-IE-2025.pdf
+JASEC,T-1/T-3,demanda primeros 8 kW,65661.44,CRC/mes,https://www.jasec.go.cr/wp-content/uploads/2021/04/TARIFAS-VIGENTES-2026-JASEC-RE-0072-IE-2025.pdf
+JASEC,T-1/T-3,demanda adicional,8207.68,CRC/kW,https://www.jasec.go.cr/wp-content/uploads/2021/04/TARIFAS-VIGENTES-2026-JASEC-RE-0072-IE-2025.pdf

@@ -1,0 +1,8 @@
+rubro,tipo,CRC_mes
+Depreciación y costo de oportunidad capital,CF,900000.0
+Conectividad contratada,CF,400000.0
+Seguridad y administración,CF,400000.0
+Alquiler y otros,CF,300000.0
+Trabajo operativo,CV lineal,733333.3333333334
+Otros insumos variables,CV lineal,5133333.333333334
+Congestión y soporte,CV cuadrático,2688888.8888888895

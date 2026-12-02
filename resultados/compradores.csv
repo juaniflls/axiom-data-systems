@@ -1,0 +1,1001 @@
+id_comprador,segmento,presupuesto_crc,a_crc,b_crc_por_vm,naturaleza
+1,PYME,1000000,30000,1000,simulado
+2,Profesional independiente,1000000,30000,1000,simulado
+3,Desarrollo de software,1000000,30000,1000,simulado
+4,Investigación,1000000,30000,1000,simulado
+5,Investigación,1000000,30000,1000,simulado
+6,Profesional independiente,1000000,30000,1000,simulado
+7,PYME,1000000,30000,1000,simulado
+8,Desarrollo de software,1000000,30000,1000,simulado
+9,PYME,1000000,30000,1000,simulado
+10,PYME,1000000,30000,1000,simulado
+11,Desarrollo de software,1000000,30000,1000,simulado
+12,Profesional independiente,1000000,30000,1000,simulado
+13,Desarrollo de software,1000000,30000,1000,simulado
+14,Profesional independiente,1000000,30000,1000,simulado
+15,Desarrollo de software,1000000,30000,1000,simulado
+16,Profesional independiente,1000000,30000,1000,simulado
+17,Desarrollo de software,1000000,30000,1000,simulado
+18,PYME,1000000,30000,1000,simulado
+19,Profesional independiente,1000000,30000,1000,simulado
+20,Investigación,1000000,30000,1000,simulado
+21,Desarrollo de software,1000000,30000,1000,simulado
+22,Investigación,1000000,30000,1000,simulado
+23,PYME,1000000,30000,1000,simulado
+24,Profesional independiente,1000000,30000,1000,simulado
+25,Profesional independiente,1000000,30000,1000,simulado
+26,Desarrollo de software,1000000,30000,1000,simulado
+27,Investigación,1000000,30000,1000,simulado
+28,Profesional independiente,1000000,30000,1000,simulado
+29,Desarrollo de software,1000000,30000,1000,simulado
+30,Investigación,1000000,30000,1000,simulado
+31,Investigación,1000000,30000,1000,simulado
+32,PYME,1000000,30000,1000,simulado
+33,PYME,1000000,30000,1000,simulado
+34,Desarrollo de software,1000000,30000,1000,simulado
+35,Profesional independiente,1000000,30000,1000,simulado
+36,PYME,1000000,30000,1000,simulado
+37,Profesional independiente,1000000,30000,1000,simulado
+38,Profesional independiente,1000000,30000,1000,simulado
+39,Investigación,1000000,30000,1000,simulado
+40,Desarrollo de software,1000000,30000,1000,simulado
+41,PYME,1000000,30000,1000,simulado
+42,Profesional independiente,1000000,30000,1000,simulado
+43,Desarrollo de software,1000000,30000,1000,simulado
+44,Investigación,1000000,30000,1000,simulado
+45,PYME,1000000,30000,1000,simulado
+46,Profesional independiente,1000000,30000,1000,simulado
+47,Investigación,1000000,30000,1000,simulado
+48,Profesional independiente,1000000,30000,1000,simulado
+49,Desarrollo de software,1000000,30000,1000,simulado
+50,Profesional independiente,1000000,30000,1000,simulado
+51,Profesional independiente,1000000,30000,1000,simulado
+52,PYME,1000000,30000,1000,simulado
+53,Investigación,1000000,30000,1000,simulado
+54,Investigación,1000000,30000,1000,simulado
+55,Investigación,1000000,30000,1000,simulado
+56,PYME,1000000,30000,1000,simulado
+57,Desarrollo de software,1000000,30000,1000,simulado
+58,PYME,1000000,30000,1000,simulado
+59,Desarrollo de software,1000000,30000,1000,simulado
+60,Desarrollo de software,1000000,30000,1000,simulado
+61,Profesional independiente,1000000,30000,1000,simulado
+62,Desarrollo de software,1000000,30000,1000,simulado
+63,Investigación,1000000,30000,1000,simulado
+64,Profesional independiente,1000000,30000,1000,simulado
+65,Investigación,1000000,30000,1000,simulado
+66,Investigación,1000000,30000,1000,simulado
+67,Profesional independiente,1000000,30000,1000,simulado
+68,Investigación,1000000,30000,1000,simulado
+69,PYME,1000000,30000,1000,simulado
+70,Investigación,1000000,30000,1000,simulado
+71,Profesional independiente,1000000,30000,1000,simulado
+72,PYME,1000000,30000,1000,simulado
+73,Investigación,1000000,30000,1000,simulado
+74,PYME,1000000,30000,1000,simulado
+75,Desarrollo de software,1000000,30000,1000,simulado
+76,Investigación,1000000,30000,1000,simulado
+77,Investigación,1000000,30000,1000,simulado
+78,PYME,1000000,30000,1000,simulado
+79,Desarrollo de software,1000000,30000,1000,simulado
+80,Desarrollo de software,1000000,30000,1000,simulado
+81,Profesional independiente,1000000,30000,1000,simulado
+82,Investigación,1000000,30000,1000,simulado
+83,PYME,1000000,30000,1000,simulado
+84,Profesional independiente,1000000,30000,1000,simulado
+85,Desarrollo de software,1000000,30000,1000,simulado
+86,Desarrollo de software,1000000,30000,1000,simulado
+87,PYME,1000000,30000,1000,simulado
+88,Investigación,1000000,30000,1000,simulado
+89,Profesional independiente,1000000,30000,1000,simulado
+90,Profesional independiente,1000000,30000,1000,simulado
+91,Investigación,1000000,30000,1000,simulado
+92,Profesional independiente,1000000,30000,1000,simulado
+93,Profesional independiente,1000000,30000,1000,simulado
+94,Investigación,1000000,30000,1000,simulado
+95,Profesional independiente,1000000,30000,1000,simulado
+96,Investigación,1000000,30000,1000,simulado
+97,PYME,1000000,30000,1000,simulado
+98,Desarrollo de software,1000000,30000,1000,simulado
+99,Desarrollo de software,1000000,30000,1000,simulado
+100,PYME,1000000,30000,1000,simulado
+101,Profesional independiente,1000000,30000,1000,simulado
+102,PYME,1000000,30000,1000,simulado
+103,Profesional independiente,1000000,30000,1000,simulado
+104,PYME,1000000,30000,1000,simulado
+105,Profesional independiente,1000000,30000,1000,simulado
+106,Profesional independiente,1000000,30000,1000,simulado
+107,Profesional independiente,1000000,30000,1000,simulado
+108,Desarrollo de software,1000000,30000,1000,simulado
+109,Investigación,1000000,30000,1000,simulado
+110,Desarrollo de software,1000000,30000,1000,simulado
+111,Investigación,1000000,30000,1000,simulado
+112,Profesional independiente,1000000,30000,1000,simulado
+113,Desarrollo de software,1000000,30000,1000,simulado
+114,Investigación,1000000,30000,1000,simulado
+115,Desarrollo de software,1000000,30000,1000,simulado
+116,Desarrollo de software,1000000,30000,1000,simulado
+117,PYME,1000000,30000,1000,simulado
+118,PYME,1000000,30000,1000,simulado
+119,PYME,1000000,30000,1000,simulado
+120,PYME,1000000,30000,1000,simulado
+121,Investigación,1000000,30000,1000,simulado
+122,Desarrollo de software,1000000,30000,1000,simulado
+123,Desarrollo de software,1000000,30000,1000,simulado
+124,Investigación,1000000,30000,1000,simulado
+125,Profesional independiente,1000000,30000,1000,simulado
+126,Desarrollo de software,1000000,30000,1000,simulado
+127,PYME,1000000,30000,1000,simulado
+128,Profesional independiente,1000000,30000,1000,simulado
+129,Desarrollo de software,1000000,30000,1000,simulado
+130,Desarrollo de software,1000000,30000,1000,simulado
+131,Desarrollo de software,1000000,30000,1000,simulado
+132,Desarrollo de software,1000000,30000,1000,simulado
+133,PYME,1000000,30000,1000,simulado
+134,Desarrollo de software,1000000,30000,1000,simulado
+135,Profesional independiente,1000000,30000,1000,simulado
+136,Investigación,1000000,30000,1000,simulado
+137,Desarrollo de software,1000000,30000,1000,simulado
+138,PYME,1000000,30000,1000,simulado
+139,Investigación,1000000,30000,1000,simulado
+140,Investigación,1000000,30000,1000,simulado
+141,Profesional independiente,1000000,30000,1000,simulado
+142,PYME,1000000,30000,1000,simulado
+143,Investigación,1000000,30000,1000,simulado
+144,Investigación,1000000,30000,1000,simulado
+145,Profesional independiente,1000000,30000,1000,simulado
+146,Profesional independiente,1000000,30000,1000,simulado
+147,PYME,1000000,30000,1000,simulado
+148,PYME,1000000,30000,1000,simulado
+149,Profesional independiente,1000000,30000,1000,simulado
+150,PYME,1000000,30000,1000,simulado
+151,Profesional independiente,1000000,30000,1000,simulado
+152,Investigación,1000000,30000,1000,simulado
+153,Profesional independiente,1000000,30000,1000,simulado
+154,Investigación,1000000,30000,1000,simulado
+155,Investigación,1000000,30000,1000,simulado
+156,Desarrollo de software,1000000,30000,1000,simulado
+157,PYME,1000000,30000,1000,simulado
+158,Desarrollo de software,1000000,30000,1000,simulado
+159,Desarrollo de software,1000000,30000,1000,simulado
+160,Profesional independiente,1000000,30000,1000,simulado
+161,Profesional independiente,1000000,30000,1000,simulado
+162,Desarrollo de software,1000000,30000,1000,simulado
+163,Investigación,1000000,30000,1000,simulado
+164,Investigación,1000000,30000,1000,simulado
+165,Investigación,1000000,30000,1000,simulado
+166,Profesional independiente,1000000,30000,1000,simulado
+167,Investigación,1000000,30000,1000,simulado
+168,PYME,1000000,30000,1000,simulado
+169,Investigación,1000000,30000,1000,simulado
+170,PYME,1000000,30000,1000,simulado
+171,PYME,1000000,30000,1000,simulado
+172,PYME,1000000,30000,1000,simulado
+173,Profesional independiente,1000000,30000,1000,simulado
+174,Desarrollo de software,1000000,30000,1000,simulado
+175,Desarrollo de software,1000000,30000,1000,simulado
+176,Investigación,1000000,30000,1000,simulado
+177,Desarrollo de software,1000000,30000,1000,simulado
+178,PYME,1000000,30000,1000,simulado
+179,Profesional independiente,1000000,30000,1000,simulado
+180,Desarrollo de software,1000000,30000,1000,simulado
+181,Profesional independiente,1000000,30000,1000,simulado
+182,PYME,1000000,30000,1000,simulado
+183,Investigación,1000000,30000,1000,simulado
+184,Desarrollo de software,1000000,30000,1000,simulado
+185,Investigación,1000000,30000,1000,simulado
+186,Investigación,1000000,30000,1000,simulado
+187,PYME,1000000,30000,1000,simulado
+188,Investigación,1000000,30000,1000,simulado
+189,PYME,1000000,30000,1000,simulado
+190,Investigación,1000000,30000,1000,simulado
+191,Desarrollo de software,1000000,30000,1000,simulado
+192,Desarrollo de software,1000000,30000,1000,simulado
+193,Desarrollo de software,1000000,30000,1000,simulado
+194,Investigación,1000000,30000,1000,simulado
+195,Profesional independiente,1000000,30000,1000,simulado
+196,PYME,1000000,30000,1000,simulado
+197,Investigación,1000000,30000,1000,simulado
+198,PYME,1000000,30000,1000,simulado
+199,Investigación,1000000,30000,1000,simulado
+200,Profesional independiente,1000000,30000,1000,simulado
+201,Investigación,1000000,30000,1000,simulado
+202,Profesional independiente,1000000,30000,1000,simulado
+203,Investigación,1000000,30000,1000,simulado
+204,Desarrollo de software,1000000,30000,1000,simulado
+205,Investigación,1000000,30000,1000,simulado
+206,Investigación,1000000,30000,1000,simulado
+207,Profesional independiente,1000000,30000,1000,simulado
+208,Profesional independiente,1000000,30000,1000,simulado
+209,Investigación,1000000,30000,1000,simulado
+210,Profesional independiente,1000000,30000,1000,simulado
+211,Investigación,1000000,30000,1000,simulado
+212,Desarrollo de software,1000000,30000,1000,simulado
+213,Profesional independiente,1000000,30000,1000,simulado
+214,Investigación,1000000,30000,1000,simulado
+215,Desarrollo de software,1000000,30000,1000,simulado
+216,Investigación,1000000,30000,1000,simulado
+217,PYME,1000000,30000,1000,simulado
+218,PYME,1000000,30000,1000,simulado
+219,Investigación,1000000,30000,1000,simulado
+220,Profesional independiente,1000000,30000,1000,simulado
+221,PYME,1000000,30000,1000,simulado
+222,Investigación,1000000,30000,1000,simulado
+223,Desarrollo de software,1000000,30000,1000,simulado
+224,PYME,1000000,30000,1000,simulado
+225,Desarrollo de software,1000000,30000,1000,simulado
+226,Investigación,1000000,30000,1000,simulado
+227,Profesional independiente,1000000,30000,1000,simulado
+228,Desarrollo de software,1000000,30000,1000,simulado
+229,Desarrollo de software,1000000,30000,1000,simulado
+230,PYME,1000000,30000,1000,simulado
+231,Investigación,1000000,30000,1000,simulado
+232,Profesional independiente,1000000,30000,1000,simulado
+233,PYME,1000000,30000,1000,simulado
+234,Profesional independiente,1000000,30000,1000,simulado
+235,Investigación,1000000,30000,1000,simulado
+236,Desarrollo de software,1000000,30000,1000,simulado
+237,Desarrollo de software,1000000,30000,1000,simulado
+238,Investigación,1000000,30000,1000,simulado
+239,Investigación,1000000,30000,1000,simulado
+240,Desarrollo de software,1000000,30000,1000,simulado
+241,PYME,1000000,30000,1000,simulado
+242,Desarrollo de software,1000000,30000,1000,simulado
+243,PYME,1000000,30000,1000,simulado
+244,Desarrollo de software,1000000,30000,1000,simulado
+245,Desarrollo de software,1000000,30000,1000,simulado
+246,PYME,1000000,30000,1000,simulado
+247,Profesional independiente,1000000,30000,1000,simulado
+248,Investigación,1000000,30000,1000,simulado
+249,Profesional independiente,1000000,30000,1000,simulado
+250,PYME,1000000,30000,1000,simulado
+251,PYME,1000000,30000,1000,simulado
+252,Investigación,1000000,30000,1000,simulado
+253,PYME,1000000,30000,1000,simulado
+254,Investigación,1000000,30000,1000,simulado
+255,Desarrollo de software,1000000,30000,1000,simulado
+256,PYME,1000000,30000,1000,simulado
+257,Desarrollo de software,1000000,30000,1000,simulado
+258,PYME,1000000,30000,1000,simulado
+259,PYME,1000000,30000,1000,simulado
+260,Desarrollo de software,1000000,30000,1000,simulado
+261,Profesional independiente,1000000,30000,1000,simulado
+262,PYME,1000000,30000,1000,simulado
+263,Investigación,1000000,30000,1000,simulado
+264,Profesional independiente,1000000,30000,1000,simulado
+265,Profesional independiente,1000000,30000,1000,simulado
+266,Desarrollo de software,1000000,30000,1000,simulado
+267,Investigación,1000000,30000,1000,simulado
+268,Investigación,1000000,30000,1000,simulado
+269,Desarrollo de software,1000000,30000,1000,simulado
+270,Desarrollo de software,1000000,30000,1000,simulado
+271,Investigación,1000000,30000,1000,simulado
+272,PYME,1000000,30000,1000,simulado
+273,PYME,1000000,30000,1000,simulado
+274,Profesional independiente,1000000,30000,1000,simulado
+275,Investigación,1000000,30000,1000,simulado
+276,Investigación,1000000,30000,1000,simulado
+277,Investigación,1000000,30000,1000,simulado
+278,Profesional independiente,1000000,30000,1000,simulado
+279,PYME,1000000,30000,1000,simulado
+280,PYME,1000000,30000,1000,simulado
+281,Investigación,1000000,30000,1000,simulado
+282,Investigación,1000000,30000,1000,simulado
+283,Desarrollo de software,1000000,30000,1000,simulado
+284,Investigación,1000000,30000,1000,simulado
+285,Investigación,1000000,30000,1000,simulado
+286,Profesional independiente,1000000,30000,1000,simulado
+287,PYME,1000000,30000,1000,simulado
+288,Desarrollo de software,1000000,30000,1000,simulado
+289,Desarrollo de software,1000000,30000,1000,simulado
+290,Investigación,1000000,30000,1000,simulado
+291,Profesional independiente,1000000,30000,1000,simulado
+292,Investigación,1000000,30000,1000,simulado
+293,Profesional independiente,1000000,30000,1000,simulado
+294,Investigación,1000000,30000,1000,simulado
+295,Desarrollo de software,1000000,30000,1000,simulado
+296,Desarrollo de software,1000000,30000,1000,simulado
+297,Profesional independiente,1000000,30000,1000,simulado
+298,Investigación,1000000,30000,1000,simulado
+299,Investigación,1000000,30000,1000,simulado
+300,PYME,1000000,30000,1000,simulado
+301,Investigación,1000000,30000,1000,simulado
+302,Profesional independiente,1000000,30000,1000,simulado
+303,PYME,1000000,30000,1000,simulado
+304,Profesional independiente,1000000,30000,1000,simulado
+305,Desarrollo de software,1000000,30000,1000,simulado
+306,PYME,1000000,30000,1000,simulado
+307,Investigación,1000000,30000,1000,simulado
+308,Desarrollo de software,1000000,30000,1000,simulado
+309,Investigación,1000000,30000,1000,simulado
+310,PYME,1000000,30000,1000,simulado
+311,Desarrollo de software,1000000,30000,1000,simulado
+312,Desarrollo de software,1000000,30000,1000,simulado
+313,PYME,1000000,30000,1000,simulado
+314,Investigación,1000000,30000,1000,simulado
+315,PYME,1000000,30000,1000,simulado
+316,Desarrollo de software,1000000,30000,1000,simulado
+317,Desarrollo de software,1000000,30000,1000,simulado
+318,Desarrollo de software,1000000,30000,1000,simulado
+319,Profesional independiente,1000000,30000,1000,simulado
+320,Profesional independiente,1000000,30000,1000,simulado
+321,Investigación,1000000,30000,1000,simulado
+322,PYME,1000000,30000,1000,simulado
+323,Desarrollo de software,1000000,30000,1000,simulado
+324,Profesional independiente,1000000,30000,1000,simulado
+325,Profesional independiente,1000000,30000,1000,simulado
+326,PYME,1000000,30000,1000,simulado
+327,PYME,1000000,30000,1000,simulado
+328,PYME,1000000,30000,1000,simulado
+329,PYME,1000000,30000,1000,simulado
+330,Desarrollo de software,1000000,30000,1000,simulado
+331,Desarrollo de software,1000000,30000,1000,simulado
+332,Investigación,1000000,30000,1000,simulado
+333,Investigación,1000000,30000,1000,simulado
+334,Profesional independiente,1000000,30000,1000,simulado
+335,Investigación,1000000,30000,1000,simulado
+336,Profesional independiente,1000000,30000,1000,simulado
+337,Profesional independiente,1000000,30000,1000,simulado
+338,Investigación,1000000,30000,1000,simulado
+339,PYME,1000000,30000,1000,simulado
+340,Profesional independiente,1000000,30000,1000,simulado
+341,Desarrollo de software,1000000,30000,1000,simulado
+342,Investigación,1000000,30000,1000,simulado
+343,Desarrollo de software,1000000,30000,1000,simulado
+344,Desarrollo de software,1000000,30000,1000,simulado
+345,Profesional independiente,1000000,30000,1000,simulado
+346,Investigación,1000000,30000,1000,simulado
+347,Profesional independiente,1000000,30000,1000,simulado
+348,Profesional independiente,1000000,30000,1000,simulado
+349,PYME,1000000,30000,1000,simulado
+350,PYME,1000000,30000,1000,simulado
+351,Desarrollo de software,1000000,30000,1000,simulado
+352,PYME,1000000,30000,1000,simulado
+353,Investigación,1000000,30000,1000,simulado
+354,Investigación,1000000,30000,1000,simulado
+355,Profesional independiente,1000000,30000,1000,simulado
+356,Profesional independiente,1000000,30000,1000,simulado
+357,PYME,1000000,30000,1000,simulado
+358,Profesional independiente,1000000,30000,1000,simulado
+359,PYME,1000000,30000,1000,simulado
+360,Desarrollo de software,1000000,30000,1000,simulado
+361,Profesional independiente,1000000,30000,1000,simulado
+362,Profesional independiente,1000000,30000,1000,simulado
+363,PYME,1000000,30000,1000,simulado
+364,Profesional independiente,1000000,30000,1000,simulado
+365,PYME,1000000,30000,1000,simulado
+366,Desarrollo de software,1000000,30000,1000,simulado
+367,Investigación,1000000,30000,1000,simulado
+368,Investigación,1000000,30000,1000,simulado
+369,PYME,1000000,30000,1000,simulado
+370,Profesional independiente,1000000,30000,1000,simulado
+371,Investigación,1000000,30000,1000,simulado
+372,Desarrollo de software,1000000,30000,1000,simulado
+373,Investigación,1000000,30000,1000,simulado
+374,Investigación,1000000,30000,1000,simulado
+375,Profesional independiente,1000000,30000,1000,simulado
+376,PYME,1000000,30000,1000,simulado
+377,Desarrollo de software,1000000,30000,1000,simulado
+378,Desarrollo de software,1000000,30000,1000,simulado
+379,Investigación,1000000,30000,1000,simulado
+380,Investigación,1000000,30000,1000,simulado
+381,PYME,1000000,30000,1000,simulado
+382,Profesional independiente,1000000,30000,1000,simulado
+383,Profesional independiente,1000000,30000,1000,simulado
+384,PYME,1000000,30000,1000,simulado
+385,PYME,1000000,30000,1000,simulado
+386,PYME,1000000,30000,1000,simulado
+387,PYME,1000000,30000,1000,simulado
+388,Profesional independiente,1000000,30000,1000,simulado
+389,Profesional independiente,1000000,30000,1000,simulado
+390,PYME,1000000,30000,1000,simulado
+391,Desarrollo de software,1000000,30000,1000,simulado
+392,PYME,1000000,30000,1000,simulado
+393,Investigación,1000000,30000,1000,simulado
+394,Desarrollo de software,1000000,30000,1000,simulado
+395,Desarrollo de software,1000000,30000,1000,simulado
+396,Profesional independiente,1000000,30000,1000,simulado
+397,PYME,1000000,30000,1000,simulado
+398,PYME,1000000,30000,1000,simulado
+399,Investigación,1000000,30000,1000,simulado
+400,Investigación,1000000,30000,1000,simulado
+401,Profesional independiente,1000000,30000,1000,simulado
+402,Profesional independiente,1000000,30000,1000,simulado
+403,Investigación,1000000,30000,1000,simulado
+404,Profesional independiente,1000000,30000,1000,simulado
+405,Investigación,1000000,30000,1000,simulado
+406,Desarrollo de software,1000000,30000,1000,simulado
+407,Investigación,1000000,30000,1000,simulado
+408,PYME,1000000,30000,1000,simulado
+409,Profesional independiente,1000000,30000,1000,simulado
+410,PYME,1000000,30000,1000,simulado
+411,PYME,1000000,30000,1000,simulado
+412,PYME,1000000,30000,1000,simulado
+413,Investigación,1000000,30000,1000,simulado
+414,PYME,1000000,30000,1000,simulado
+415,PYME,1000000,30000,1000,simulado
+416,Desarrollo de software,1000000,30000,1000,simulado
+417,Profesional independiente,1000000,30000,1000,simulado
+418,PYME,1000000,30000,1000,simulado
+419,Investigación,1000000,30000,1000,simulado
+420,Desarrollo de software,1000000,30000,1000,simulado
+421,Profesional independiente,1000000,30000,1000,simulado
+422,Desarrollo de software,1000000,30000,1000,simulado
+423,Profesional independiente,1000000,30000,1000,simulado
+424,Desarrollo de software,1000000,30000,1000,simulado
+425,Investigación,1000000,30000,1000,simulado
+426,PYME,1000000,30000,1000,simulado
+427,Profesional independiente,1000000,30000,1000,simulado
+428,Profesional independiente,1000000,30000,1000,simulado
+429,PYME,1000000,30000,1000,simulado
+430,Desarrollo de software,1000000,30000,1000,simulado
+431,PYME,1000000,30000,1000,simulado
+432,Desarrollo de software,1000000,30000,1000,simulado
+433,Profesional independiente,1000000,30000,1000,simulado
+434,PYME,1000000,30000,1000,simulado
+435,Investigación,1000000,30000,1000,simulado
+436,PYME,1000000,30000,1000,simulado
+437,Desarrollo de software,1000000,30000,1000,simulado
+438,Profesional independiente,1000000,30000,1000,simulado
+439,PYME,1000000,30000,1000,simulado
+440,Investigación,1000000,30000,1000,simulado
+441,Profesional independiente,1000000,30000,1000,simulado
+442,Investigación,1000000,30000,1000,simulado
+443,PYME,1000000,30000,1000,simulado
+444,Investigación,1000000,30000,1000,simulado
+445,Desarrollo de software,1000000,30000,1000,simulado
+446,Desarrollo de software,1000000,30000,1000,simulado
+447,Investigación,1000000,30000,1000,simulado
+448,Profesional independiente,1000000,30000,1000,simulado
+449,Desarrollo de software,1000000,30000,1000,simulado
+450,Investigación,1000000,30000,1000,simulado
+451,Profesional independiente,1000000,30000,1000,simulado
+452,Profesional independiente,1000000,30000,1000,simulado
+453,Investigación,1000000,30000,1000,simulado
+454,PYME,1000000,30000,1000,simulado
+455,Desarrollo de software,1000000,30000,1000,simulado
+456,Desarrollo de software,1000000,30000,1000,simulado
+457,PYME,1000000,30000,1000,simulado
+458,Desarrollo de software,1000000,30000,1000,simulado
+459,Profesional independiente,1000000,30000,1000,simulado
+460,PYME,1000000,30000,1000,simulado
+461,Desarrollo de software,1000000,30000,1000,simulado
+462,PYME,1000000,30000,1000,simulado
+463,Desarrollo de software,1000000,30000,1000,simulado
+464,Investigación,1000000,30000,1000,simulado
+465,PYME,1000000,30000,1000,simulado
+466,Profesional independiente,1000000,30000,1000,simulado
+467,PYME,1000000,30000,1000,simulado
+468,Desarrollo de software,1000000,30000,1000,simulado
+469,PYME,1000000,30000,1000,simulado
+470,Profesional independiente,1000000,30000,1000,simulado
+471,Desarrollo de software,1000000,30000,1000,simulado
+472,Profesional independiente,1000000,30000,1000,simulado
+473,Investigación,1000000,30000,1000,simulado
+474,Investigación,1000000,30000,1000,simulado
+475,Desarrollo de software,1000000,30000,1000,simulado
+476,Profesional independiente,1000000,30000,1000,simulado
+477,Profesional independiente,1000000,30000,1000,simulado
+478,PYME,1000000,30000,1000,simulado
+479,Desarrollo de software,1000000,30000,1000,simulado
+480,PYME,1000000,30000,1000,simulado
+481,Investigación,1000000,30000,1000,simulado
+482,Profesional independiente,1000000,30000,1000,simulado
+483,Investigación,1000000,30000,1000,simulado
+484,Profesional independiente,1000000,30000,1000,simulado
+485,Investigación,1000000,30000,1000,simulado
+486,PYME,1000000,30000,1000,simulado
+487,Investigación,1000000,30000,1000,simulado
+488,Desarrollo de software,1000000,30000,1000,simulado
+489,Profesional independiente,1000000,30000,1000,simulado
+490,Desarrollo de software,1000000,30000,1000,simulado
+491,Profesional independiente,1000000,30000,1000,simulado
+492,Profesional independiente,1000000,30000,1000,simulado
+493,Profesional independiente,1000000,30000,1000,simulado
+494,Desarrollo de software,1000000,30000,1000,simulado
+495,Investigación,1000000,30000,1000,simulado
+496,Investigación,1000000,30000,1000,simulado
+497,PYME,1000000,30000,1000,simulado
+498,Investigación,1000000,30000,1000,simulado
+499,Profesional independiente,1000000,30000,1000,simulado
+500,Investigación,1000000,30000,1000,simulado
+501,PYME,1000000,30000,1000,simulado
+502,Desarrollo de software,1000000,30000,1000,simulado
+503,Profesional independiente,1000000,30000,1000,simulado
+504,Profesional independiente,1000000,30000,1000,simulado
+505,Investigación,1000000,30000,1000,simulado
+506,Investigación,1000000,30000,1000,simulado
+507,Desarrollo de software,1000000,30000,1000,simulado
+508,PYME,1000000,30000,1000,simulado
+509,Investigación,1000000,30000,1000,simulado
+510,PYME,1000000,30000,1000,simulado
+511,Profesional independiente,1000000,30000,1000,simulado
+512,Desarrollo de software,1000000,30000,1000,simulado
+513,Profesional independiente,1000000,30000,1000,simulado
+514,Profesional independiente,1000000,30000,1000,simulado
+515,Profesional independiente,1000000,30000,1000,simulado
+516,PYME,1000000,30000,1000,simulado
+517,Profesional independiente,1000000,30000,1000,simulado
+518,PYME,1000000,30000,1000,simulado
+519,Investigación,1000000,30000,1000,simulado
+520,Desarrollo de software,1000000,30000,1000,simulado
+521,Investigación,1000000,30000,1000,simulado
+522,PYME,1000000,30000,1000,simulado
+523,PYME,1000000,30000,1000,simulado
+524,Profesional independiente,1000000,30000,1000,simulado
+525,Investigación,1000000,30000,1000,simulado
+526,Investigación,1000000,30000,1000,simulado
+527,Profesional independiente,1000000,30000,1000,simulado
+528,PYME,1000000,30000,1000,simulado
+529,Profesional independiente,1000000,30000,1000,simulado
+530,Profesional independiente,1000000,30000,1000,simulado
+531,Desarrollo de software,1000000,30000,1000,simulado
+532,PYME,1000000,30000,1000,simulado
+533,PYME,1000000,30000,1000,simulado
+534,Investigación,1000000,30000,1000,simulado
+535,Desarrollo de software,1000000,30000,1000,simulado
+536,PYME,1000000,30000,1000,simulado
+537,Investigación,1000000,30000,1000,simulado
+538,PYME,1000000,30000,1000,simulado
+539,Desarrollo de software,1000000,30000,1000,simulado
+540,PYME,1000000,30000,1000,simulado
+541,Desarrollo de software,1000000,30000,1000,simulado
+542,PYME,1000000,30000,1000,simulado
+543,PYME,1000000,30000,1000,simulado
+544,PYME,1000000,30000,1000,simulado
+545,Profesional independiente,1000000,30000,1000,simulado
+546,PYME,1000000,30000,1000,simulado
+547,Investigación,1000000,30000,1000,simulado
+548,Desarrollo de software,1000000,30000,1000,simulado
+549,Desarrollo de software,1000000,30000,1000,simulado
+550,Desarrollo de software,1000000,30000,1000,simulado
+551,Profesional independiente,1000000,30000,1000,simulado
+552,Investigación,1000000,30000,1000,simulado
+553,Profesional independiente,1000000,30000,1000,simulado
+554,Investigación,1000000,30000,1000,simulado
+555,Profesional independiente,1000000,30000,1000,simulado
+556,Desarrollo de software,1000000,30000,1000,simulado
+557,Desarrollo de software,1000000,30000,1000,simulado
+558,Profesional independiente,1000000,30000,1000,simulado
+559,Profesional independiente,1000000,30000,1000,simulado
+560,Profesional independiente,1000000,30000,1000,simulado
+561,Desarrollo de software,1000000,30000,1000,simulado
+562,PYME,1000000,30000,1000,simulado
+563,Investigación,1000000,30000,1000,simulado
+564,PYME,1000000,30000,1000,simulado
+565,Profesional independiente,1000000,30000,1000,simulado
+566,PYME,1000000,30000,1000,simulado
+567,PYME,1000000,30000,1000,simulado
+568,PYME,1000000,30000,1000,simulado
+569,Desarrollo de software,1000000,30000,1000,simulado
+570,Desarrollo de software,1000000,30000,1000,simulado
+571,Profesional independiente,1000000,30000,1000,simulado
+572,Investigación,1000000,30000,1000,simulado
+573,Investigación,1000000,30000,1000,simulado
+574,PYME,1000000,30000,1000,simulado
+575,PYME,1000000,30000,1000,simulado
+576,Investigación,1000000,30000,1000,simulado
+577,Profesional independiente,1000000,30000,1000,simulado
+578,Desarrollo de software,1000000,30000,1000,simulado
+579,Profesional independiente,1000000,30000,1000,simulado
+580,PYME,1000000,30000,1000,simulado
+581,PYME,1000000,30000,1000,simulado
+582,Profesional independiente,1000000,30000,1000,simulado
+583,PYME,1000000,30000,1000,simulado
+584,PYME,1000000,30000,1000,simulado
+585,Investigación,1000000,30000,1000,simulado
+586,Profesional independiente,1000000,30000,1000,simulado
+587,Desarrollo de software,1000000,30000,1000,simulado
+588,PYME,1000000,30000,1000,simulado
+589,Profesional independiente,1000000,30000,1000,simulado
+590,Profesional independiente,1000000,30000,1000,simulado
+591,Profesional independiente,1000000,30000,1000,simulado
+592,Profesional independiente,1000000,30000,1000,simulado
+593,PYME,1000000,30000,1000,simulado
+594,Profesional independiente,1000000,30000,1000,simulado
+595,Investigación,1000000,30000,1000,simulado
+596,Profesional independiente,1000000,30000,1000,simulado
+597,Desarrollo de software,1000000,30000,1000,simulado
+598,Profesional independiente,1000000,30000,1000,simulado
+599,Desarrollo de software,1000000,30000,1000,simulado
+600,Desarrollo de software,1000000,30000,1000,simulado
+601,Desarrollo de software,1000000,30000,1000,simulado
+602,Profesional independiente,1000000,30000,1000,simulado
+603,Desarrollo de software,1000000,30000,1000,simulado
+604,PYME,1000000,30000,1000,simulado
+605,Profesional independiente,1000000,30000,1000,simulado
+606,Desarrollo de software,1000000,30000,1000,simulado
+607,Investigación,1000000,30000,1000,simulado
+608,Desarrollo de software,1000000,30000,1000,simulado
+609,Profesional independiente,1000000,30000,1000,simulado
+610,Profesional independiente,1000000,30000,1000,simulado
+611,Profesional independiente,1000000,30000,1000,simulado
+612,Investigación,1000000,30000,1000,simulado
+613,Profesional independiente,1000000,30000,1000,simulado
+614,Investigación,1000000,30000,1000,simulado
+615,Desarrollo de software,1000000,30000,1000,simulado
+616,Desarrollo de software,1000000,30000,1000,simulado
+617,PYME,1000000,30000,1000,simulado
+618,Investigación,1000000,30000,1000,simulado
+619,PYME,1000000,30000,1000,simulado
+620,PYME,1000000,30000,1000,simulado
+621,Investigación,1000000,30000,1000,simulado
+622,Investigación,1000000,30000,1000,simulado
+623,PYME,1000000,30000,1000,simulado
+624,Investigación,1000000,30000,1000,simulado
+625,Desarrollo de software,1000000,30000,1000,simulado
+626,PYME,1000000,30000,1000,simulado
+627,Investigación,1000000,30000,1000,simulado
+628,Investigación,1000000,30000,1000,simulado
+629,Desarrollo de software,1000000,30000,1000,simulado
+630,Investigación,1000000,30000,1000,simulado
+631,Desarrollo de software,1000000,30000,1000,simulado
+632,Investigación,1000000,30000,1000,simulado
+633,Investigación,1000000,30000,1000,simulado
+634,Investigación,1000000,30000,1000,simulado
+635,PYME,1000000,30000,1000,simulado
+636,Desarrollo de software,1000000,30000,1000,simulado
+637,PYME,1000000,30000,1000,simulado
+638,Investigación,1000000,30000,1000,simulado
+639,Profesional independiente,1000000,30000,1000,simulado
+640,Profesional independiente,1000000,30000,1000,simulado
+641,Desarrollo de software,1000000,30000,1000,simulado
+642,Profesional independiente,1000000,30000,1000,simulado
+643,Profesional independiente,1000000,30000,1000,simulado
+644,Investigación,1000000,30000,1000,simulado
+645,Profesional independiente,1000000,30000,1000,simulado
+646,Investigación,1000000,30000,1000,simulado
+647,Investigación,1000000,30000,1000,simulado
+648,Desarrollo de software,1000000,30000,1000,simulado
+649,Profesional independiente,1000000,30000,1000,simulado
+650,Profesional independiente,1000000,30000,1000,simulado
+651,Investigación,1000000,30000,1000,simulado
+652,Desarrollo de software,1000000,30000,1000,simulado
+653,PYME,1000000,30000,1000,simulado
+654,Profesional independiente,1000000,30000,1000,simulado
+655,Desarrollo de software,1000000,30000,1000,simulado
+656,Desarrollo de software,1000000,30000,1000,simulado
+657,Profesional independiente,1000000,30000,1000,simulado
+658,Desarrollo de software,1000000,30000,1000,simulado
+659,PYME,1000000,30000,1000,simulado
+660,Investigación,1000000,30000,1000,simulado
+661,PYME,1000000,30000,1000,simulado
+662,Desarrollo de software,1000000,30000,1000,simulado
+663,PYME,1000000,30000,1000,simulado
+664,PYME,1000000,30000,1000,simulado
+665,Desarrollo de software,1000000,30000,1000,simulado
+666,Desarrollo de software,1000000,30000,1000,simulado
+667,Desarrollo de software,1000000,30000,1000,simulado
+668,Profesional independiente,1000000,30000,1000,simulado
+669,Profesional independiente,1000000,30000,1000,simulado
+670,PYME,1000000,30000,1000,simulado
+671,Profesional independiente,1000000,30000,1000,simulado
+672,Desarrollo de software,1000000,30000,1000,simulado
+673,Desarrollo de software,1000000,30000,1000,simulado
+674,PYME,1000000,30000,1000,simulado
+675,Desarrollo de software,1000000,30000,1000,simulado
+676,Desarrollo de software,1000000,30000,1000,simulado
+677,Desarrollo de software,1000000,30000,1000,simulado
+678,PYME,1000000,30000,1000,simulado
+679,Desarrollo de software,1000000,30000,1000,simulado
+680,Profesional independiente,1000000,30000,1000,simulado
+681,Desarrollo de software,1000000,30000,1000,simulado
+682,PYME,1000000,30000,1000,simulado
+683,Profesional independiente,1000000,30000,1000,simulado
+684,Profesional independiente,1000000,30000,1000,simulado
+685,PYME,1000000,30000,1000,simulado
+686,Profesional independiente,1000000,30000,1000,simulado
+687,Investigación,1000000,30000,1000,simulado
+688,Desarrollo de software,1000000,30000,1000,simulado
+689,Investigación,1000000,30000,1000,simulado
+690,Profesional independiente,1000000,30000,1000,simulado
+691,Profesional independiente,1000000,30000,1000,simulado
+692,Profesional independiente,1000000,30000,1000,simulado
+693,Profesional independiente,1000000,30000,1000,simulado
+694,Profesional independiente,1000000,30000,1000,simulado
+695,PYME,1000000,30000,1000,simulado
+696,Investigación,1000000,30000,1000,simulado
+697,Desarrollo de software,1000000,30000,1000,simulado
+698,Desarrollo de software,1000000,30000,1000,simulado
+699,PYME,1000000,30000,1000,simulado
+700,PYME,1000000,30000,1000,simulado
+701,Desarrollo de software,1000000,30000,1000,simulado
+702,Desarrollo de software,1000000,30000,1000,simulado
+703,PYME,1000000,30000,1000,simulado
+704,PYME,1000000,30000,1000,simulado
+705,PYME,1000000,30000,1000,simulado
+706,Desarrollo de software,1000000,30000,1000,simulado
+707,PYME,1000000,30000,1000,simulado
+708,Desarrollo de software,1000000,30000,1000,simulado
+709,Investigación,1000000,30000,1000,simulado
+710,Investigación,1000000,30000,1000,simulado
+711,Desarrollo de software,1000000,30000,1000,simulado
+712,Desarrollo de software,1000000,30000,1000,simulado
+713,Desarrollo de software,1000000,30000,1000,simulado
+714,Profesional independiente,1000000,30000,1000,simulado
+715,Profesional independiente,1000000,30000,1000,simulado
+716,Profesional independiente,1000000,30000,1000,simulado
+717,Desarrollo de software,1000000,30000,1000,simulado
+718,Investigación,1000000,30000,1000,simulado
+719,PYME,1000000,30000,1000,simulado
+720,Desarrollo de software,1000000,30000,1000,simulado
+721,PYME,1000000,30000,1000,simulado
+722,Profesional independiente,1000000,30000,1000,simulado
+723,Profesional independiente,1000000,30000,1000,simulado
+724,PYME,1000000,30000,1000,simulado
+725,Profesional independiente,1000000,30000,1000,simulado
+726,PYME,1000000,30000,1000,simulado
+727,Desarrollo de software,1000000,30000,1000,simulado
+728,PYME,1000000,30000,1000,simulado
+729,Investigación,1000000,30000,1000,simulado
+730,Desarrollo de software,1000000,30000,1000,simulado
+731,Desarrollo de software,1000000,30000,1000,simulado
+732,Investigación,1000000,30000,1000,simulado
+733,Profesional independiente,1000000,30000,1000,simulado
+734,Profesional independiente,1000000,30000,1000,simulado
+735,PYME,1000000,30000,1000,simulado
+736,Desarrollo de software,1000000,30000,1000,simulado
+737,Desarrollo de software,1000000,30000,1000,simulado
+738,Investigación,1000000,30000,1000,simulado
+739,Desarrollo de software,1000000,30000,1000,simulado
+740,Profesional independiente,1000000,30000,1000,simulado
+741,Profesional independiente,1000000,30000,1000,simulado
+742,Profesional independiente,1000000,30000,1000,simulado
+743,Desarrollo de software,1000000,30000,1000,simulado
+744,Investigación,1000000,30000,1000,simulado
+745,Profesional independiente,1000000,30000,1000,simulado
+746,Investigación,1000000,30000,1000,simulado
+747,Desarrollo de software,1000000,30000,1000,simulado
+748,Investigación,1000000,30000,1000,simulado
+749,Investigación,1000000,30000,1000,simulado
+750,PYME,1000000,30000,1000,simulado
+751,Profesional independiente,1000000,30000,1000,simulado
+752,PYME,1000000,30000,1000,simulado
+753,PYME,1000000,30000,1000,simulado
+754,Profesional independiente,1000000,30000,1000,simulado
+755,Desarrollo de software,1000000,30000,1000,simulado
+756,Investigación,1000000,30000,1000,simulado
+757,Desarrollo de software,1000000,30000,1000,simulado
+758,Investigación,1000000,30000,1000,simulado
+759,PYME,1000000,30000,1000,simulado
+760,Desarrollo de software,1000000,30000,1000,simulado
+761,PYME,1000000,30000,1000,simulado
+762,Desarrollo de software,1000000,30000,1000,simulado
+763,Profesional independiente,1000000,30000,1000,simulado
+764,Profesional independiente,1000000,30000,1000,simulado
+765,Investigación,1000000,30000,1000,simulado
+766,Profesional independiente,1000000,30000,1000,simulado
+767,Desarrollo de software,1000000,30000,1000,simulado
+768,Investigación,1000000,30000,1000,simulado
+769,PYME,1000000,30000,1000,simulado
+770,Investigación,1000000,30000,1000,simulado
+771,Desarrollo de software,1000000,30000,1000,simulado
+772,Profesional independiente,1000000,30000,1000,simulado
+773,PYME,1000000,30000,1000,simulado
+774,Desarrollo de software,1000000,30000,1000,simulado
+775,Profesional independiente,1000000,30000,1000,simulado
+776,Profesional independiente,1000000,30000,1000,simulado
+777,Investigación,1000000,30000,1000,simulado
+778,PYME,1000000,30000,1000,simulado
+779,Investigación,1000000,30000,1000,simulado
+780,Profesional independiente,1000000,30000,1000,simulado
+781,Profesional independiente,1000000,30000,1000,simulado
+782,Desarrollo de software,1000000,30000,1000,simulado
+783,PYME,1000000,30000,1000,simulado
+784,PYME,1000000,30000,1000,simulado
+785,Investigación,1000000,30000,1000,simulado
+786,Desarrollo de software,1000000,30000,1000,simulado
+787,PYME,1000000,30000,1000,simulado
+788,Desarrollo de software,1000000,30000,1000,simulado
+789,Desarrollo de software,1000000,30000,1000,simulado
+790,PYME,1000000,30000,1000,simulado
+791,PYME,1000000,30000,1000,simulado
+792,Investigación,1000000,30000,1000,simulado
+793,Desarrollo de software,1000000,30000,1000,simulado
+794,Profesional independiente,1000000,30000,1000,simulado
+795,Investigación,1000000,30000,1000,simulado
+796,Investigación,1000000,30000,1000,simulado
+797,Profesional independiente,1000000,30000,1000,simulado
+798,Investigación,1000000,30000,1000,simulado
+799,Investigación,1000000,30000,1000,simulado
+800,Investigación,1000000,30000,1000,simulado
+801,PYME,1000000,30000,1000,simulado
+802,Investigación,1000000,30000,1000,simulado
+803,Desarrollo de software,1000000,30000,1000,simulado
+804,Profesional independiente,1000000,30000,1000,simulado
+805,Desarrollo de software,1000000,30000,1000,simulado
+806,Profesional independiente,1000000,30000,1000,simulado
+807,Desarrollo de software,1000000,30000,1000,simulado
+808,PYME,1000000,30000,1000,simulado
+809,Investigación,1000000,30000,1000,simulado
+810,Profesional independiente,1000000,30000,1000,simulado
+811,PYME,1000000,30000,1000,simulado
+812,Profesional independiente,1000000,30000,1000,simulado
+813,Desarrollo de software,1000000,30000,1000,simulado
+814,Investigación,1000000,30000,1000,simulado
+815,Profesional independiente,1000000,30000,1000,simulado
+816,Profesional independiente,1000000,30000,1000,simulado
+817,PYME,1000000,30000,1000,simulado
+818,PYME,1000000,30000,1000,simulado
+819,Desarrollo de software,1000000,30000,1000,simulado
+820,Profesional independiente,1000000,30000,1000,simulado
+821,PYME,1000000,30000,1000,simulado
+822,Desarrollo de software,1000000,30000,1000,simulado
+823,PYME,1000000,30000,1000,simulado
+824,Desarrollo de software,1000000,30000,1000,simulado
+825,Desarrollo de software,1000000,30000,1000,simulado
+826,PYME,1000000,30000,1000,simulado
+827,Desarrollo de software,1000000,30000,1000,simulado
+828,Profesional independiente,1000000,30000,1000,simulado
+829,Profesional independiente,1000000,30000,1000,simulado
+830,PYME,1000000,30000,1000,simulado
+831,PYME,1000000,30000,1000,simulado
+832,PYME,1000000,30000,1000,simulado
+833,Investigación,1000000,30000,1000,simulado
+834,PYME,1000000,30000,1000,simulado
+835,Profesional independiente,1000000,30000,1000,simulado
+836,Profesional independiente,1000000,30000,1000,simulado
+837,Profesional independiente,1000000,30000,1000,simulado
+838,PYME,1000000,30000,1000,simulado
+839,PYME,1000000,30000,1000,simulado
+840,Profesional independiente,1000000,30000,1000,simulado
+841,Investigación,1000000,30000,1000,simulado
+842,Desarrollo de software,1000000,30000,1000,simulado
+843,Profesional independiente,1000000,30000,1000,simulado
+844,PYME,1000000,30000,1000,simulado
+845,PYME,1000000,30000,1000,simulado
+846,PYME,1000000,30000,1000,simulado
+847,PYME,1000000,30000,1000,simulado
+848,PYME,1000000,30000,1000,simulado
+849,Profesional independiente,1000000,30000,1000,simulado
+850,Desarrollo de software,1000000,30000,1000,simulado
+851,Profesional independiente,1000000,30000,1000,simulado
+852,Profesional independiente,1000000,30000,1000,simulado
+853,Profesional independiente,1000000,30000,1000,simulado
+854,PYME,1000000,30000,1000,simulado
+855,Investigación,1000000,30000,1000,simulado
+856,Profesional independiente,1000000,30000,1000,simulado
+857,PYME,1000000,30000,1000,simulado
+858,PYME,1000000,30000,1000,simulado
+859,Desarrollo de software,1000000,30000,1000,simulado
+860,Profesional independiente,1000000,30000,1000,simulado
+861,Profesional independiente,1000000,30000,1000,simulado
+862,Profesional independiente,1000000,30000,1000,simulado
+863,PYME,1000000,30000,1000,simulado
+864,Profesional independiente,1000000,30000,1000,simulado
+865,Profesional independiente,1000000,30000,1000,simulado
+866,Desarrollo de software,1000000,30000,1000,simulado
+867,Profesional independiente,1000000,30000,1000,simulado
+868,Profesional independiente,1000000,30000,1000,simulado
+869,Investigación,1000000,30000,1000,simulado
+870,PYME,1000000,30000,1000,simulado
+871,Investigación,1000000,30000,1000,simulado
+872,PYME,1000000,30000,1000,simulado
+873,PYME,1000000,30000,1000,simulado
+874,PYME,1000000,30000,1000,simulado
+875,Desarrollo de software,1000000,30000,1000,simulado
+876,Desarrollo de software,1000000,30000,1000,simulado
+877,Desarrollo de software,1000000,30000,1000,simulado
+878,Desarrollo de software,1000000,30000,1000,simulado
+879,Desarrollo de software,1000000,30000,1000,simulado
+880,Desarrollo de software,1000000,30000,1000,simulado
+881,PYME,1000000,30000,1000,simulado
+882,Profesional independiente,1000000,30000,1000,simulado
+883,Investigación,1000000,30000,1000,simulado
+884,PYME,1000000,30000,1000,simulado
+885,Profesional independiente,1000000,30000,1000,simulado
+886,Desarrollo de software,1000000,30000,1000,simulado
+887,PYME,1000000,30000,1000,simulado
+888,PYME,1000000,30000,1000,simulado
+889,PYME,1000000,30000,1000,simulado
+890,Investigación,1000000,30000,1000,simulado
+891,PYME,1000000,30000,1000,simulado
+892,Desarrollo de software,1000000,30000,1000,simulado
+893,Desarrollo de software,1000000,30000,1000,simulado
+894,Profesional independiente,1000000,30000,1000,simulado
+895,Desarrollo de software,1000000,30000,1000,simulado
+896,Desarrollo de software,1000000,30000,1000,simulado
+897,Desarrollo de software,1000000,30000,1000,simulado
+898,PYME,1000000,30000,1000,simulado
+899,PYME,1000000,30000,1000,simulado
+900,Desarrollo de software,1000000,30000,1000,simulado
+901,PYME,1000000,30000,1000,simulado
+902,PYME,1000000,30000,1000,simulado
+903,PYME,1000000,30000,1000,simulado
+904,Profesional independiente,1000000,30000,1000,simulado
+905,Investigación,1000000,30000,1000,simulado
+906,Desarrollo de software,1000000,30000,1000,simulado
+907,Investigación,1000000,30000,1000,simulado
+908,PYME,1000000,30000,1000,simulado
+909,Investigación,1000000,30000,1000,simulado
+910,PYME,1000000,30000,1000,simulado
+911,Profesional independiente,1000000,30000,1000,simulado
+912,PYME,1000000,30000,1000,simulado
+913,Investigación,1000000,30000,1000,simulado
+914,Profesional independiente,1000000,30000,1000,simulado
+915,Desarrollo de software,1000000,30000,1000,simulado
+916,Investigación,1000000,30000,1000,simulado
+917,Desarrollo de software,1000000,30000,1000,simulado
+918,Profesional independiente,1000000,30000,1000,simulado
+919,Investigación,1000000,30000,1000,simulado
+920,Desarrollo de software,1000000,30000,1000,simulado
+921,Profesional independiente,1000000,30000,1000,simulado
+922,Desarrollo de software,1000000,30000,1000,simulado
+923,Investigación,1000000,30000,1000,simulado
+924,PYME,1000000,30000,1000,simulado
+925,PYME,1000000,30000,1000,simulado
+926,Profesional independiente,1000000,30000,1000,simulado
+927,Desarrollo de software,1000000,30000,1000,simulado
+928,Investigación,1000000,30000,1000,simulado
+929,Investigación,1000000,30000,1000,simulado
+930,Desarrollo de software,1000000,30000,1000,simulado
+931,Desarrollo de software,1000000,30000,1000,simulado
+932,Desarrollo de software,1000000,30000,1000,simulado
+933,Investigación,1000000,30000,1000,simulado
+934,Desarrollo de software,1000000,30000,1000,simulado
+935,Investigación,1000000,30000,1000,simulado
+936,Profesional independiente,1000000,30000,1000,simulado
+937,PYME,1000000,30000,1000,simulado
+938,PYME,1000000,30000,1000,simulado
+939,Investigación,1000000,30000,1000,simulado
+940,Desarrollo de software,1000000,30000,1000,simulado
+941,Desarrollo de software,1000000,30000,1000,simulado
+942,Investigación,1000000,30000,1000,simulado
+943,Profesional independiente,1000000,30000,1000,simulado
+944,Investigación,1000000,30000,1000,simulado
+945,PYME,1000000,30000,1000,simulado
+946,PYME,1000000,30000,1000,simulado
+947,Profesional independiente,1000000,30000,1000,simulado
+948,PYME,1000000,30000,1000,simulado
+949,Profesional independiente,1000000,30000,1000,simulado
+950,Investigación,1000000,30000,1000,simulado
+951,PYME,1000000,30000,1000,simulado
+952,Investigación,1000000,30000,1000,simulado
+953,Desarrollo de software,1000000,30000,1000,simulado
+954,Investigación,1000000,30000,1000,simulado
+955,Profesional independiente,1000000,30000,1000,simulado
+956,Desarrollo de software,1000000,30000,1000,simulado
+957,Investigación,1000000,30000,1000,simulado
+958,Desarrollo de software,1000000,30000,1000,simulado
+959,Profesional independiente,1000000,30000,1000,simulado
+960,Investigación,1000000,30000,1000,simulado
+961,PYME,1000000,30000,1000,simulado
+962,Investigación,1000000,30000,1000,simulado
+963,Profesional independiente,1000000,30000,1000,simulado
+964,PYME,1000000,30000,1000,simulado
+965,Profesional independiente,1000000,30000,1000,simulado
+966,Desarrollo de software,1000000,30000,1000,simulado
+967,Desarrollo de software,1000000,30000,1000,simulado
+968,Investigación,1000000,30000,1000,simulado
+969,Profesional independiente,1000000,30000,1000,simulado
+970,PYME,1000000,30000,1000,simulado
+971,Investigación,1000000,30000,1000,simulado
+972,Investigación,1000000,30000,1000,simulado
+973,Investigación,1000000,30000,1000,simulado
+974,Investigación,1000000,30000,1000,simulado
+975,PYME,1000000,30000,1000,simulado
+976,PYME,1000000,30000,1000,simulado
+977,PYME,1000000,30000,1000,simulado
+978,Desarrollo de software,1000000,30000,1000,simulado
+979,Investigación,1000000,30000,1000,simulado
+980,Desarrollo de software,1000000,30000,1000,simulado
+981,Desarrollo de software,1000000,30000,1000,simulado
+982,Desarrollo de software,1000000,30000,1000,simulado
+983,Desarrollo de software,1000000,30000,1000,simulado
+984,Desarrollo de software,1000000,30000,1000,simulado
+985,Desarrollo de software,1000000,30000,1000,simulado
+986,Desarrollo de software,1000000,30000,1000,simulado
+987,Desarrollo de software,1000000,30000,1000,simulado
+988,Investigación,1000000,30000,1000,simulado
+989,PYME,1000000,30000,1000,simulado
+990,Profesional independiente,1000000,30000,1000,simulado
+991,Investigación,1000000,30000,1000,simulado
+992,Desarrollo de software,1000000,30000,1000,simulado
+993,PYME,1000000,30000,1000,simulado
+994,Investigación,1000000,30000,1000,simulado
+995,Desarrollo de software,1000000,30000,1000,simulado
+996,Desarrollo de software,1000000,30000,1000,simulado
+997,Desarrollo de software,1000000,30000,1000,simulado
+998,Investigación,1000000,30000,1000,simulado
+999,Profesional independiente,1000000,30000,1000,simulado
+1000,Desarrollo de software,1000000,30000,1000,simulado

@@ -1,0 +1,25 @@
+parametro,valor,naturaleza
+empresa,Axiom Data Systems,Definición del caso
+periodo,mes de 30 dias,Definición del caso
+moneda,CRC,Definición del caso
+unidad,"1 VM reservada por mes: 2 vCPU, 4 GiB RAM; Linux, 720 horas de disponibilidad",Definición del caso
+seed,42,Supuesto experimental
+tipo_cambio_supuesto,500,Supuesto experimental
+firmas,20,Supuesto experimental
+compradores,1000,Supuesto experimental
+demanda_intercepto_precio,30000,Supuesto experimental
+demanda_pendiente_individual,1000,Supuesto experimental
+presupuesto_individual,1000000,Supuesto experimental
+costo_fijo,2000000,Supuesto experimental
+costo_lineal,8000,Supuesto experimental
+costo_cuadratico,5,Supuesto experimental
+servidores,25,Supuesto experimental
+slots_por_servidor,40,Supuesto experimental
+salario_hora,4000,Supuesto experimental
+slots_por_hora_trabajo,4,Supuesto experimental
+impuesto_unitario,0,Supuesto experimental
+ubicacion,"Cartago, Costa Rica",Definición del caso
+costo_externo_unitario,1000,Supuesto experimental
+precio_almacenamiento,5000,Supuesto experimental
+presupuesto_ejemplo,120000,Supuesto experimental
+alpha_consumidor,0.6,Supuesto experimental

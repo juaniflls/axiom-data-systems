@@ -1,0 +1,49 @@
+prueba,resultado
+Parámetros positivos,APROBADA
+Derivadas cruzadas,APROBADA
+Envolvente,APROBADA
+Óptimo discreto factible,APROBADA
+Hicks conserva utilidad,APROBADA
+TMS igual precio relativo,APROBADA
+Aversión al riesgo,APROBADA
+Rendimientos constantes,APROBADA
+Tangencia RMST = w/r,APROBADA
+Producción factible alternativa,APROBADA
+CMg=CTMe en mínimo no restringido,APROBADA
+CPO firma base,APROBADA
+Cierre y capacidad,APROBADA
+Identidad beneficios,APROBADA
+Beneficio cero LR,APROBADA
+Nash dilema,APROBADA
+Mixto equiprobable,APROBADA
+Walras ambos mercados,APROBADA
+Igualdad TMS,APROBADA
+Impuesto correctivo mejora bienestar,APROBADA
+A2 domina A3,APROBADA
+Probabilidades válidas,APROBADA
+Desglose reconcilia CT,APROBADA
+Anclaje al precio local,APROBADA
+Consumo dentro del bloque JASEC,APROBADA
+Pico provisionado cubre carga operativa,APROBADA
+Capacidad RAM y CPU benchmark,APROBADA
+Reconciliación factura eléctrica,APROBADA
+Cierre sin intercambio,APROBADA
+Capacidad calibrada,APROBADA
+Balance de mercado calibrado,APROBADA
+Presupuesto intertemporal,APROBADA
+EP = beneficio más CF,APROBADA
+Consistencia del total agregado de diapositivas,APROBADA
+Metadato de clases del inventario privado,APROBADA
+Consistencia del recuento agregado de imágenes,APROBADA
+Decisión base coincide con calibración,APROBADA
+Todos los planes respetan capacidad,APROBADA
+Anclajes comerciales reproducidos,APROBADA
+Interpolación reproduce mediciones,APROBADA
+Bloque tarifario interpolado,APROBADA
+CF alternativo reconciliado,APROBADA
+Óptimo energético validado contra malla,APROBADA
+Mercado heterogéneo conciliado,APROBADA
+Presupuesto individual respetado,APROBADA
+Capacidad individual respetada,APROBADA
+Excedente individual no negativo,APROBADA
+Umbrales producen beneficio cero,APROBADA
