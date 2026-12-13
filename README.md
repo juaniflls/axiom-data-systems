@@ -88,3 +88,7 @@ The original 40 figures and competitive baseline are retained. Nine new figures 
 ![Monopoly equilibrium](resultados/figuras/14a_monopolio_equilibrio.png)
 
 ![Differentiation viability frontier](resultados/figuras/15d_frontera_diferenciacion.png)
+
+## Interactive defense
+
+[Presentation HTML](Presentaci%C3%B3n/Axiom_Presentacion.html) · [Generator notebook](Presentaci%C3%B3n/Axiom_Presentacion_Generador.ipynb). The self-contained HTML includes all 49 figures as presentation-resolution copies, the original competitive viability laboratory, a new differentiation laboratory, 23 core slides, three appendices and a configurable 30-minute countdown. Download the HTML and open it in a browser (no live server is required). The generator writes only the presentation HTML.
