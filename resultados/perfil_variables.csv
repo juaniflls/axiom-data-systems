@@ -57,7 +57,7 @@ resultados/clasificacion_bienes.csv,bien,object,0,4,ver notebook
 resultados/clasificacion_bienes.csv,rival,object,0,2,ver notebook
 resultados/clasificacion_bienes.csv,excluible,object,0,2,ver notebook
 resultados/clasificacion_bienes.csv,tipo,object,0,4,ver notebook
-resultados/combinaciones_asequibles.csv,vm,int64,0,9,VM-mes
+resultados/combinaciones_asequibles.csv,vm,int64,0,9,ver notebook
 resultados/combinaciones_asequibles.csv,almacenamiento,int64,0,25,ver notebook
 resultados/combinaciones_asequibles.csv,gasto,int64,0,25,ver notebook
 resultados/combinaciones_asequibles.csv,UT,float64,0,117,ver notebook
@@ -79,22 +79,22 @@ resultados/comparacion_calibracion.csv,recaudacion,float64,0,1,ver notebook
 resultados/comparacion_calibracion.csv,bienestar,float64,0,2,ver notebook
 resultados/comparacion_calibracion.csv,decision,object,0,2,ver notebook
 resultados/comportamiento.csv,caso,object,0,2,ver notebook
-resultados/comportamiento.csv,DAP_crc,int64,0,1,CRC
-resultados/comportamiento.csv,DAA_crc,int64,0,2,CRC
+resultados/comportamiento.csv,DAP_crc,int64,0,1,ver notebook
+resultados/comportamiento.csv,DAA_crc,int64,0,2,ver notebook
 resultados/compradores.csv,id_comprador,int64,0,1000,ver notebook
 resultados/compradores.csv,segmento,object,0,4,ver notebook
-resultados/compradores.csv,presupuesto_crc,int64,0,1,CRC
-resultados/compradores.csv,a_crc,int64,0,1,CRC
-resultados/compradores.csv,b_crc_por_vm,int64,0,1,CRC
+resultados/compradores.csv,presupuesto_crc,int64,0,1,ver notebook
+resultados/compradores.csv,a_crc,int64,0,1,ver notebook
+resultados/compradores.csv,b_crc_por_vm,int64,0,1,ver notebook
 resultados/compradores.csv,naturaleza,object,0,1,ver notebook
 resultados/compradores_heterogeneos.csv,id_comprador,int64,0,1000,ver notebook
 resultados/compradores_heterogeneos.csv,segmento,object,0,4,ver notebook
-resultados/compradores_heterogeneos.csv,a_crc,float64,0,1000,CRC
-resultados/compradores_heterogeneos.csv,b_crc_por_vm,float64,0,1000,CRC
-resultados/compradores_heterogeneos.csv,presupuesto_crc,float64,0,1000,CRC
-resultados/compradores_heterogeneos.csv,q_vm,float64,0,1000,VM-mes
-resultados/compradores_heterogeneos.csv,gasto_crc,float64,0,1000,CRC
-resultados/compradores_heterogeneos.csv,excedente_crc,float64,0,1000,CRC
+resultados/compradores_heterogeneos.csv,a_crc,float64,0,1000,ver notebook
+resultados/compradores_heterogeneos.csv,b_crc_por_vm,float64,0,1000,ver notebook
+resultados/compradores_heterogeneos.csv,presupuesto_crc,float64,0,1000,ver notebook
+resultados/compradores_heterogeneos.csv,q_vm,float64,0,1000,ver notebook
+resultados/compradores_heterogeneos.csv,gasto_crc,float64,0,1000,ver notebook
+resultados/compradores_heterogeneos.csv,excedente_crc,float64,0,1000,ver notebook
 resultados/compradores_heterogeneos.csv,naturaleza,object,0,1,ver notebook
 resultados/costo_beneficio.csv,ano,int64,0,4,ver notebook
 resultados/costo_beneficio.csv,beneficio,int64,0,2,ver notebook
@@ -106,14 +106,14 @@ resultados/costos.csv,CV,float64,0,400,ver notebook
 resultados/costos.csv,CT,float64,0,400,ver notebook
 resultados/costos.csv,CMg,float64,0,400,ver notebook
 resultados/costos.csv,CFMe,float64,0,400,ver notebook
-resultados/costos.csv,CVMe,float64,0,400,VM-mes
+resultados/costos.csv,CVMe,float64,0,400,ver notebook
 resultados/costos.csv,CTMe,float64,0,400,ver notebook
 resultados/criterios_bienestar.csv,criterio,object,0,4,ver notebook
 resultados/criterios_bienestar.csv,x_A,float64,0,4,ver notebook
 resultados/criterios_bienestar.csv,y_A,float64,0,4,ver notebook
 resultados/decision_energia_no_lineal.csv,modelo,object,0,2,ver notebook
 resultados/decision_energia_no_lineal.csv,q,float64,0,2,ver notebook
-resultados/decision_energia_no_lineal.csv,beneficio_crc,float64,0,2,CRC
+resultados/decision_energia_no_lineal.csv,beneficio_crc,float64,0,2,ver notebook
 resultados/decisiones_individuales.csv,decision,object,0,5,ver notebook
 resultados/decisiones_individuales.csv,q,float64,0,3,ver notebook
 resultados/decisiones_individuales.csv,beneficio,float64,0,5,ver notebook
@@ -125,7 +125,7 @@ resultados/demanda.csv,P,float64,0,301,ver notebook
 resultados/demanda.csv,Q,float64,0,301,ver notebook
 resultados/desglose_costos.csv,rubro,object,0,7,ver notebook
 resultados/desglose_costos.csv,tipo,object,0,3,ver notebook
-resultados/desglose_costos.csv,CRC_mes,float64,0,6,CRC
+resultados/desglose_costos.csv,CRC_mes,float64,0,6,ver notebook
 resultados/economias_alcance.csv,C_separado,int64,0,1,ver notebook
 resultados/economias_alcance.csv,C_conjunto,int64,0,1,ver notebook
 resultados/economias_alcance.csv,ahorro,int64,0,1,ver notebook
@@ -139,16 +139,16 @@ resultados/eleccion_intertemporal.csv,consumo_2,float64,0,1,ver notebook
 resultados/eleccion_intertemporal.csv,ahorro_1,float64,0,1,ver notebook
 resultados/eleccion_intertemporal.csv,tasa,float64,0,1,ver notebook
 resultados/eleccion_intertemporal.csv,descuento,float64,0,1,ver notebook
-resultados/energia_curva_comparada.csv,q_vm_mes,float64,0,501,VM-mes
+resultados/energia_curva_comparada.csv,q_vm_mes,float64,0,501,ver notebook
 resultados/energia_curva_comparada.csv,carga_cpu_supuesta,float64,0,501,ver notebook
 resultados/energia_curva_comparada.csv,kwh_interpolado,float64,0,501,ver notebook
-resultados/energia_curva_comparada.csv,factura_interpolada_crc,float64,0,501,CRC
-resultados/energia_curva_comparada.csv,factura_lineal_crc,float64,0,501,CRC
-resultados/energia_curva_comparada.csv,diferencia_crc,float64,0,501,CRC
-resultados/equilibrio_heterogeneo.csv,precio_crc,float64,0,1,CRC
-resultados/equilibrio_heterogeneo.csv,Q_vm,float64,0,1,VM-mes
+resultados/energia_curva_comparada.csv,factura_interpolada_crc,float64,0,501,ver notebook
+resultados/energia_curva_comparada.csv,factura_lineal_crc,float64,0,501,ver notebook
+resultados/energia_curva_comparada.csv,diferencia_crc,float64,0,501,ver notebook
+resultados/equilibrio_heterogeneo.csv,precio_crc,float64,0,1,ver notebook
+resultados/equilibrio_heterogeneo.csv,Q_vm,float64,0,1,ver notebook
 resultados/equilibrio_heterogeneo.csv,q_axiom,float64,0,1,ver notebook
-resultados/equilibrio_heterogeneo.csv,beneficio_axiom_crc,float64,0,1,CRC
+resultados/equilibrio_heterogeneo.csv,beneficio_axiom_crc,float64,0,1,ver notebook
 resultados/equilibrio_heterogeneo.csv,participacion_axiom,float64,0,1,ver notebook
 resultados/escenarios.csv,escenario,object,0,10,ver notebook
 resultados/escenarios.csv,P,float64,0,10,ver notebook
@@ -186,25 +186,25 @@ resultados/escenarios_calibrados.csv,bienestar,float64,0,8,ver notebook
 resultados/escenarios_calibrados.csv,decision,object,0,2,ver notebook
 resultados/firmas.csv,id_firma,int64,0,20,ver notebook
 resultados/firmas.csv,nombre,object,0,20,ver notebook
-resultados/firmas.csv,capacidad_vm,int64,0,1,VM-mes
-resultados/firmas.csv,CF_crc,int64,0,1,CRC
-resultados/firmas.csv,c_crc,int64,0,1,CRC
-resultados/firmas.csv,d_crc,int64,0,1,CRC
+resultados/firmas.csv,capacidad_vm,int64,0,1,ver notebook
+resultados/firmas.csv,CF_crc,int64,0,1,ver notebook
+resultados/firmas.csv,c_crc,int64,0,1,ver notebook
+resultados/firmas.csv,d_crc,int64,0,1,ver notebook
 resultados/firmas.csv,naturaleza,object,0,1,ver notebook
 resultados/firmas_heterogeneas.csv,id_firma,int64,0,20,ver notebook
 resultados/firmas_heterogeneas.csv,empresa,object,0,20,ver notebook
-resultados/firmas_heterogeneas.csv,F_crc,float64,0,20,CRC
-resultados/firmas_heterogeneas.csv,c_crc,float64,0,20,CRC
-resultados/firmas_heterogeneas.csv,d_crc,float64,0,20,CRC
-resultados/firmas_heterogeneas.csv,capacidad_vm,float64,0,20,VM-mes
-resultados/firmas_heterogeneas.csv,q_vm,float64,0,20,VM-mes
-resultados/firmas_heterogeneas.csv,ingreso_crc,float64,0,20,CRC
-resultados/firmas_heterogeneas.csv,beneficio_crc,float64,0,20,CRC
+resultados/firmas_heterogeneas.csv,F_crc,float64,0,20,ver notebook
+resultados/firmas_heterogeneas.csv,c_crc,float64,0,20,ver notebook
+resultados/firmas_heterogeneas.csv,d_crc,float64,0,20,ver notebook
+resultados/firmas_heterogeneas.csv,capacidad_vm,float64,0,20,ver notebook
+resultados/firmas_heterogeneas.csv,q_vm,float64,0,20,ver notebook
+resultados/firmas_heterogeneas.csv,ingreso_crc,float64,0,20,ver notebook
+resultados/firmas_heterogeneas.csv,beneficio_crc,float64,0,20,ver notebook
 resultados/firmas_heterogeneas.csv,naturaleza,object,0,1,ver notebook
-resultados/frontera_viabilidad.csv,precio_crc,float64,0,101,CRC
-resultados/frontera_viabilidad.csv,CF_crc,float64,0,81,CRC
-resultados/frontera_viabilidad.csv,q_vm,float64,0,63,VM-mes
-resultados/frontera_viabilidad.csv,beneficio_crc,float64,0,5179,CRC
+resultados/frontera_viabilidad.csv,precio_crc,float64,0,101,ver notebook
+resultados/frontera_viabilidad.csv,CF_crc,float64,0,81,ver notebook
+resultados/frontera_viabilidad.csv,q_vm,float64,0,63,ver notebook
+resultados/frontera_viabilidad.csv,beneficio_crc,float64,0,5179,ver notebook
 resultados/hicks.csv,situacion,object,0,3,ver notebook
 resultados/hicks.csv,x,float64,0,3,ver notebook
 resultados/hicks.csv,y,float64,0,2,ver notebook
@@ -222,10 +222,10 @@ resultados/juego_repetido.csv,ronda,int64,0,5,ver notebook
 resultados/juego_repetido.csv,AXIOM,object,0,2,ver notebook
 resultados/juego_repetido.csv,rival,object,0,2,ver notebook
 resultados/juego_repetido.csv,pago_A,int64,0,3,ver notebook
-resultados/matriz_cobertura.csv,tesis,object,0,12,ver notebook
-resultados/matriz_cobertura.csv,tema,object,0,12,ver notebook
-resultados/matriz_cobertura.csv,indicadores_rubrica,object,0,8,ver notebook
-resultados/matriz_cobertura.csv,implementacion,object,0,12,ver notebook
+resultados/matriz_cobertura.csv,tesis,float64,0,13,ver notebook
+resultados/matriz_cobertura.csv,tema,object,0,13,ver notebook
+resultados/matriz_cobertura.csv,indicadores_rubrica,object,0,9,ver notebook
+resultados/matriz_cobertura.csv,implementacion,object,0,13,ver notebook
 resultados/mercados_interdependientes.csv,caso,object,0,2,ver notebook
 resultados/mercados_interdependientes.csv,Px_miles,float64,0,2,ver notebook
 resultados/mercados_interdependientes.csv,Py_miles,float64,0,2,ver notebook
@@ -268,8 +268,8 @@ resultados/referencias_precios_comparadas.csv,url,object,0,3,ver notebook
 resultados/referencias_precios_comparadas.csv,limitacion,object,0,3,ver notebook
 resultados/referencias_precios_comparadas.csv,fecha_consulta,object,0,1,ver notebook
 resultados/referencias_precios_comparadas.csv,naturaleza,object,0,2,ver notebook
-resultados/referencias_precios_comparadas.csv,precio_crc_supuesto,float64,0,3,CRC
-resultados/renta_economica.csv,ventaja_por_vm,int64,0,1,VM-mes
+resultados/referencias_precios_comparadas.csv,precio_crc_supuesto,float64,0,3,ver notebook
+resultados/renta_economica.csv,ventaja_por_vm,int64,0,1,ver notebook
 resultados/renta_economica.csv,q,float64,0,1,ver notebook
 resultados/renta_economica.csv,renta_potencial,float64,0,1,ver notebook
 resultados/renta_economica.csv,beneficio_economico_si_renta_capitalizada,int64,0,1,ver notebook
@@ -281,14 +281,14 @@ resultados/resumen_incertidumbre.csv,p05,float64,0,3,ver notebook
 resultados/resumen_incertidumbre.csv,mediana,float64,0,3,ver notebook
 resultados/resumen_incertidumbre.csv,p95,float64,0,3,ver notebook
 resultados/robustez_estrategias.csv,estrategia,object,0,5,ver notebook
-resultados/robustez_estrategias.csv,precio_crc,float64,0,101,CRC
-resultados/robustez_estrategias.csv,q_vm,float64,0,100,VM-mes
-resultados/robustez_estrategias.csv,beneficio_crc,float64,0,360,CRC
+resultados/robustez_estrategias.csv,precio_crc,float64,0,101,ver notebook
+resultados/robustez_estrategias.csv,q_vm,float64,0,100,ver notebook
+resultados/robustez_estrategias.csv,beneficio_crc,float64,0,360,ver notebook
 resultados/segmentos_consumo.csv,segmento,object,0,4,ver notebook
 resultados/segmentos_consumo.csv,compradores,int64,0,4,ver notebook
-resultados/segmentos_consumo.csv,q_vm,float64,0,4,VM-mes
-resultados/segmentos_consumo.csv,gasto_crc,float64,0,4,CRC
-resultados/segmentos_consumo.csv,excedente_crc,float64,0,4,CRC
+resultados/segmentos_consumo.csv,q_vm,float64,0,4,ver notebook
+resultados/segmentos_consumo.csv,gasto_crc,float64,0,4,ver notebook
+resultados/segmentos_consumo.csv,excedente_crc,float64,0,4,ver notebook
 resultados/sensibilidad_anclaje.csv,proveedor_ancla,object,0,3,ver notebook
 resultados/sensibilidad_anclaje.csv,precio_ancla,float64,0,3,ver notebook
 resultados/sensibilidad_anclaje.csv,A_implicado,float64,0,3,ver notebook
@@ -322,14 +322,121 @@ resultados/trazabilidad_rubrica.csv,criterio,object,0,6,ver notebook
 resultados/trazabilidad_rubrica.csv,evidencia,object,0,6,ver notebook
 resultados/umbrales_estrategias.csv,estrategia,object,0,5,ver notebook
 resultados/umbrales_estrategias.csv,q_min_CTMe,float64,0,3,ver notebook
-resultados/umbrales_estrategias.csv,precio_min_crc,float64,0,5,CRC
-resultados/umbrales_estrategias.csv,brecha_vs_base_crc,float64,0,5,CRC
+resultados/umbrales_estrategias.csv,precio_min_crc,float64,0,5,ver notebook
+resultados/umbrales_estrategias.csv,brecha_vs_base_crc,float64,0,5,ver notebook
 resultados/utilidad_total_marginal.csv,unidades,int64,0,25,ver notebook
 resultados/utilidad_total_marginal.csv,UT_compute,float64,0,25,ver notebook
 resultados/utilidad_total_marginal.csv,UM_compute,float64,1,24,ver notebook
 resultados/utilidad_total_marginal.csv,UT_almacenamiento,float64,0,25,ver notebook
 resultados/utilidad_total_marginal.csv,UM_almacenamiento,float64,1,24,ver notebook
-resultados/validaciones.csv,prueba,object,0,48,ver notebook
+resultados/v4_competencia_monopolistica.csv,regimen,object,0,3,ver notebook
+resultados/v4_competencia_monopolistica.csv,a,float64,0,3,ver notebook
+resultados/v4_competencia_monopolistica.csv,b,float64,0,1,ver notebook
+resultados/v4_competencia_monopolistica.csv,CF,float64,0,1,ver notebook
+resultados/v4_competencia_monopolistica.csv,q,float64,0,3,ver notebook
+resultados/v4_competencia_monopolistica.csv,P,float64,0,3,ver notebook
+resultados/v4_competencia_monopolistica.csv,CMg,float64,0,3,ver notebook
+resultados/v4_competencia_monopolistica.csv,CTMe,float64,0,3,ver notebook
+resultados/v4_competencia_monopolistica.csv,beneficio,float64,0,3,ver notebook
+resultados/v4_competencia_monopolistica.csv,markup,float64,0,3,ver notebook
+resultados/v4_competencia_monopolistica.csv,escala_eficiente,float64,0,1,ver notebook
+resultados/v4_competencia_monopolistica.csv,capacidad_ociosa,float64,0,3,ver notebook
+resultados/v4_frontera_diferenciacion.csv,diferenciacion,float64,0,61,ver notebook
+resultados/v4_frontera_diferenciacion.csv,costo_adicional,float64,0,61,ver notebook
+resultados/v4_frontera_diferenciacion.csv,a,float64,0,61,ver notebook
+resultados/v4_frontera_diferenciacion.csv,b,int64,0,1,ver notebook
+resultados/v4_frontera_diferenciacion.csv,CF,float64,0,61,ver notebook
+resultados/v4_frontera_diferenciacion.csv,q,float64,0,61,ver notebook
+resultados/v4_frontera_diferenciacion.csv,P,float64,0,61,ver notebook
+resultados/v4_frontera_diferenciacion.csv,CMg,float64,0,61,ver notebook
+resultados/v4_frontera_diferenciacion.csv,CTMe,float64,0,3721,ver notebook
+resultados/v4_frontera_diferenciacion.csv,beneficio,float64,0,3721,ver notebook
+resultados/v4_frontera_diferenciacion.csv,markup,float64,0,61,ver notebook
+resultados/v4_frontera_diferenciacion.csv,escala_eficiente,float64,0,8,ver notebook
+resultados/v4_frontera_diferenciacion.csv,capacidad_ociosa,float64,0,61,ver notebook
+resultados/v4_innovacion.csv,mes,int64,0,25,ver notebook
+resultados/v4_innovacion.csv,a,float64,0,25,ver notebook
+resultados/v4_innovacion.csv,b,int64,0,1,ver notebook
+resultados/v4_innovacion.csv,CF,float64,0,1,ver notebook
+resultados/v4_innovacion.csv,q,float64,0,25,ver notebook
+resultados/v4_innovacion.csv,P,float64,0,25,ver notebook
+resultados/v4_innovacion.csv,CMg,float64,0,25,ver notebook
+resultados/v4_innovacion.csv,CTMe,float64,0,25,ver notebook
+resultados/v4_innovacion.csv,beneficio,float64,0,25,ver notebook
+resultados/v4_innovacion.csv,markup,float64,0,25,ver notebook
+resultados/v4_innovacion.csv,escala_eficiente,float64,0,1,ver notebook
+resultados/v4_innovacion.csv,capacidad_ociosa,float64,0,25,ver notebook
+resultados/v4_inversion.csv,inversion_crc,float64,0,201,ver notebook
+resultados/v4_inversion.csv,a,float64,0,201,ver notebook
+resultados/v4_inversion.csv,b,int64,0,1,ver notebook
+resultados/v4_inversion.csv,CF,float64,0,201,ver notebook
+resultados/v4_inversion.csv,q,float64,0,201,ver notebook
+resultados/v4_inversion.csv,P,float64,0,201,ver notebook
+resultados/v4_inversion.csv,CMg,float64,0,201,ver notebook
+resultados/v4_inversion.csv,CTMe,float64,0,201,ver notebook
+resultados/v4_inversion.csv,beneficio,float64,0,201,ver notebook
+resultados/v4_inversion.csv,markup,float64,0,201,ver notebook
+resultados/v4_inversion.csv,escala_eficiente,float64,0,17,ver notebook
+resultados/v4_inversion.csv,capacidad_ociosa,float64,0,201,ver notebook
+resultados/v4_monopolio.csv,regimen,object,0,3,ver notebook
+resultados/v4_monopolio.csv,Q,float64,0,2,ver notebook
+resultados/v4_monopolio.csv,P,float64,0,2,ver notebook
+resultados/v4_monopolio.csv,IT,float64,0,3,ver notebook
+resultados/v4_monopolio.csv,CV,float64,0,2,ver notebook
+resultados/v4_monopolio.csv,CF,float64,0,1,ver notebook
+resultados/v4_monopolio.csv,CT,float64,0,2,ver notebook
+resultados/v4_monopolio.csv,beneficio,float64,0,3,ver notebook
+resultados/v4_monopolio.csv,CS,float64,0,3,ver notebook
+resultados/v4_monopolio.csv,PS,float64,0,3,ver notebook
+resultados/v4_monopolio.csv,bienestar,float64,0,3,ver notebook
+resultados/v4_monopolio.csv,CMg,float64,0,2,ver notebook
+resultados/v4_publicidad.csv,regimen,object,0,3,ver notebook
+resultados/v4_publicidad.csv,a,int64,0,3,ver notebook
+resultados/v4_publicidad.csv,b,float64,0,2,ver notebook
+resultados/v4_publicidad.csv,CF,float64,0,2,ver notebook
+resultados/v4_publicidad.csv,q,float64,0,3,ver notebook
+resultados/v4_publicidad.csv,P,float64,0,3,ver notebook
+resultados/v4_publicidad.csv,CMg,float64,0,3,ver notebook
+resultados/v4_publicidad.csv,CTMe,float64,0,3,ver notebook
+resultados/v4_publicidad.csv,beneficio,float64,0,3,ver notebook
+resultados/v4_publicidad.csv,markup,float64,0,3,ver notebook
+resultados/v4_publicidad.csv,escala_eficiente,float64,0,2,ver notebook
+resultados/v4_publicidad.csv,capacidad_ociosa,float64,0,3,ver notebook
+resultados/v4_regulacion.csv,regimen,object,0,4,ver notebook
+resultados/v4_regulacion.csv,Q,float64,0,4,ver notebook
+resultados/v4_regulacion.csv,P,float64,0,4,ver notebook
+resultados/v4_regulacion.csv,IT,float64,0,4,ver notebook
+resultados/v4_regulacion.csv,CV,float64,0,4,ver notebook
+resultados/v4_regulacion.csv,CF,float64,0,1,ver notebook
+resultados/v4_regulacion.csv,CT,float64,0,4,ver notebook
+resultados/v4_regulacion.csv,beneficio,float64,0,4,ver notebook
+resultados/v4_regulacion.csv,CS,float64,0,4,ver notebook
+resultados/v4_regulacion.csv,PS,float64,0,4,ver notebook
+resultados/v4_regulacion.csv,bienestar,float64,0,4,ver notebook
+resultados/v4_regulacion.csv,CMg,float64,0,1,ver notebook
+resultados/v4_rentas.csv,fraccion,float64,0,5,ver notebook
+resultados/v4_rentas.csv,gasto_real,float64,0,5,ver notebook
+resultados/v4_rentas.csv,beneficio,float64,0,5,ver notebook
+resultados/v4_rentas.csv,bienestar,float64,0,5,ver notebook
+resultados/v4_segmentos.csv,regimen,object,0,2,ver notebook
+resultados/v4_segmentos.csv,segmento,object,0,2,ver notebook
+resultados/v4_segmentos.csv,Q,float64,0,4,ver notebook
+resultados/v4_segmentos.csv,P,float64,0,3,ver notebook
+resultados/v4_segmentos.csv,CS,float64,0,4,ver notebook
+resultados/v4_segmentos.csv,IT,float64,0,4,ver notebook
+resultados/v4_segmentos_resumen.csv,regimen,object,0,2,ver notebook
+resultados/v4_segmentos_resumen.csv,Q,float64,0,1,ver notebook
+resultados/v4_segmentos_resumen.csv,P,float64,0,2,ver notebook
+resultados/v4_segmentos_resumen.csv,IT,float64,0,2,ver notebook
+resultados/v4_segmentos_resumen.csv,CV,float64,0,1,ver notebook
+resultados/v4_segmentos_resumen.csv,CF,float64,0,1,ver notebook
+resultados/v4_segmentos_resumen.csv,CT,float64,0,1,ver notebook
+resultados/v4_segmentos_resumen.csv,beneficio,float64,0,2,ver notebook
+resultados/v4_segmentos_resumen.csv,CS,float64,0,2,ver notebook
+resultados/v4_segmentos_resumen.csv,PS,float64,0,2,ver notebook
+resultados/v4_segmentos_resumen.csv,bienestar,float64,0,2,ver notebook
+resultados/v4_segmentos_resumen.csv,CMg,float64,0,1,ver notebook
+resultados/validaciones.csv,prueba,object,0,69,ver notebook
 resultados/validaciones.csv,resultado,object,0,1,ver notebook
 resultados/ventaja_comparativa.csv,economia,object,0,2,ver notebook
 resultados/ventaja_comparativa.csv,horas_compute,int64,0,2,ver notebook

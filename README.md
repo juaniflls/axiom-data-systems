@@ -13,7 +13,7 @@
 
 ## Research question
 
-How can a price-taking cloud infrastructure firm optimize production, investment and resource allocation while evaluating uncertainty, market equilibrium, social welfare and ethical constraints?
+How can a price-taking cloud infrastructure firm optimize production, investment and resource allocation while evaluating uncertainty, market equilibrium, market power, differentiation, social welfare and ethical constraints?
 
 The modeled service is a reserved virtual machine-month (2 vCPU, 4 GiB RAM, 720 hours). A competitive market is a simplifying analytical benchmark, not a claim about the actual structure of the Costa Rican cloud industry.
 
@@ -32,12 +32,12 @@ At the calibrated price, a hypothetical combined automation and support-optimiza
 
 | Output | Scope |
 |---|---|
-| [Executed Jupyter notebook](Axiom_Data_Systems.ipynb) | Ten course topics, mathematical derivations, calculations and visualizations |
+| [Executed Jupyter notebook](Axiom_Data_Systems.ipynb) | Twelve course topics, mathematical derivations, calculations and visualizations |
 | [Configuration](config.json) | Explicit central assumptions and reproducible random seed |
 | [Input data](datos/) | Published commercial prices, server benchmark, electricity tariff and aggregate course metadata |
-| [Results](resultados/) | 57 CSV outputs, including three catalogs |
-| [Figures](resultados/figuras/) | 40 distinct figures in PNG and SVG |
-| [Validation results](resultados/validaciones.csv) | 48 internal checks, including three aggregate metadata checks |
+| [Results](resultados/) | 67 CSV outputs, including three catalogs |
+| [Figures](resultados/figuras/) | 49 distinct figures in PNG and SVG |
+| [Validation results](resultados/validaciones.csv) | 69 internal checks, including three aggregate metadata checks |
 | [Figure catalog](resultados/catalogo_figuras.csv) | Figure paths for reuse |
 
 ## Selected visualizations
@@ -56,7 +56,7 @@ The notebook progresses from economic assumptions and constrained optimization t
 
 - Observed reference inputs: [DigitalOcean](https://www.digitalocean.com/pricing/droplets), [PartVPS](https://partvps.com/es/vps/san-jose-costa-rica), [Navégalo](https://navegalo.com/cloud-servers), [SPECpower 2025](https://www.spec.org/power_ssj2008/results/res2025q1/power_ssj2008-20250310-01503.html) and [JASEC tariff schedule](https://www.jasec.go.cr/wp-content/uploads/2021/04/TARIFAS-VIGENTES-2026-JASEC-RE-0072-IE-2025.pdf). Commercial observations are dated November 27, 2026 in the input CSV. Plans are not exactly equivalent.
 - The firm, budgets, preferences, labor costs, market size and most internal costs are synthetic. The exchange rate of CRC 500/USD is an assumption. No transaction microdata or cloud utilization traces were used to estimate demand.
-- Academic cutoff: November 26, 2026. Monopoly is not yet included in this snapshot. Course coverage is thematic, not certification of every classroom equation.
+- Academic cutoff: December 10, 2026. Monopoly and monopolistic competition are included as explicitly separate counterfactuals. Course coverage is thematic, not certification of every classroom equation.
 - No personal classroom data or institutional course documents are included. Original source documents remain with the author. No open-source license has been granted by default; upstream references remain subject to their own terms.
 
 ## Reproduce locally
@@ -80,3 +80,11 @@ Run `bash publish.sh --private` to create a private repository, or `bash publish
 ## Language
 
 Research notebook, datasets and labels: Spanish. Portfolio README: English for international accessibility.
+
+## V4 — Market structures (December 2026)
+
+The original 40 figures and competitive baseline are retained. Nine new figures and ten tables cover single-price monopoly, perfect and segment-based discrimination, welfare, natural monopoly regulation, rent dissipation, short- and long-run monopolistic competition, advertising, innovation erosion, investment and differentiation viability. [New model code](scripts/estructuras_v4.py). All new parameters are synthetic. The sectoral monopoly consolidates 20 identical plants; the differentiated firm has residual demand and limited market power. These two scopes must not be confused.
+
+![Monopoly equilibrium](resultados/figuras/14a_monopolio_equilibrio.png)
+
+![Differentiation viability frontier](resultados/figuras/15d_frontera_diferenciacion.png)

@@ -9,8 +9,8 @@ for c in nb.cells:
     if c.cell_type=='code':
         assert c.execution_count is not None
         assert all(o.output_type!='error' for o in c.outputs)
-v=pd.read_csv(r/'validaciones.csv'); assert len(v)==48 and v.resultado.eq('APROBADA').all()
-f=pd.read_csv(r/'catalogo_figuras.csv'); assert len(f)==40 and f.figura.is_unique
+v=pd.read_csv(r/'validaciones.csv'); assert len(v)==69 and v.resultado.eq('APROBADA').all()
+f=pd.read_csv(r/'catalogo_figuras.csv'); assert len(f)==49 and f.figura.is_unique
 for col in ['png','svg']:
     assert all((root/p).is_file() and (root/p).stat().st_size>0 for p in f[col])
 a=pd.read_csv(r/'comparacion_calibracion.csv'); assert np.allclose(a.IT-a.CT-a.impuesto_firma,a.beneficio)
